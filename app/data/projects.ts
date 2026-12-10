@@ -140,6 +140,27 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "mixer-mr18",
+    name: "Mixer MR18",
+    category: "App · Som ao vivo",
+    year: 2026,
+    status: "em desenvolvimento",
+    problem:
+      "A Midas MR18 é uma mesa de som sem botões: tudo se controla por app, pela rede. O Mixer MR18 é um controle completo para ela, pensado para operar ao vivo, no computador, no tablet ou no celular, com vários aparelhos ao mesmo tempo.",
+    highlights: [
+      "O técnico opera a mesa pelo computador enquanto cada músico ajusta o próprio retorno pelo celular, tudo sincronizado",
+      "EQ e compressor visuais, com o espectro do canal ao vivo atrás da curva, para ver o que está sendo corrigido",
+      "Faders seguros para o palco: o arrasto é relativo, então um toque sem querer não faz o volume pular",
+      "Conferido numa MR18 real, e um simulador da mesa permite testar tudo sem ela",
+    ],
+    images: [
+      { src: "/projects/mixer.webp", alt: "Mesa com os 16 canais" },
+      { src: "/projects/mixer-eq.webp", alt: "Equalizador com o espectro do canal ao vivo" },
+      { src: "/projects/mixer-comp.webp", alt: "Compressor com a curva e o histórico do sinal" },
+      { src: "/projects/mixer-efeitos.webp", alt: "Rack com os quatro processadores de efeito" },
+    ],
+  },
+  {
     slug: "escandir",
     name: "Escandir",
     category: "Editor · Poesia",
